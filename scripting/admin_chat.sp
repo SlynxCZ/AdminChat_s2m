@@ -36,17 +36,17 @@
  * Admin messages on Source2Mod, in SourcePawn: what SourceMod's basechat does.
  *
  *   sm_say <message>             -> everybody's chat, as an admin message
- *   sm_csay <message>            -> the center of everybody's screen
- *   sm_hsay <message>            -> the center HTML panel (CS2's hint)
- *   sm_chat <message>            -> the admins only
- *   sm_psay <target> <message>   -> one player (and the admins see it too)
+ *   csay <message>            -> the center of everybody's screen
+ *   hsay <message>            -> the center HTML panel (CS2's hint)
+ *   chat <message>            -> the admins only
+ *   psay <target> <message>   -> one player (and the admins see it too)
  *
  * And SourceMod's chat shortcuts, typed in chat:
  *
  *   say_team @message  -> to the admins, from anybody (a player asking for help)
  *   say @message       -> sm_say       \
- *   say @@target text  -> sm_psay       > admins only; for anybody else the
- *   say @@@message     -> sm_csay      /  line is ordinary chat
+ *   say @@target text  -> psay       > admins only; for anybody else the
+ *   say @@@message     -> csay      /  line is ordinary chat
  *
  * Who is an admin here is the core's permission admin.chat
  * (configs/permissions.json). Every message is logged with who sent it.
@@ -81,8 +81,8 @@ public Plugin myinfo =
 
 enum struct Settings
 {
-	bool showNames;         // the admin's name on sm_say / sm_csay / sm_hsay, else "ADMIN"
-	int hintSeconds;        // how long sm_hsay stays
+	bool showNames;         // the admin's name on sm_say / csay / hsay, else "ADMIN"
+	int hintSeconds;        // how long hsay stays
 	bool teamChatToAdmins;  // say_team @message reaches the admins
 	bool chatShortcuts;     // say @ / @@ / @@@ for admins
 }
@@ -105,50 +105,44 @@ public void OnPluginStart()
 	Source2ModHooks.Hook(HookPoint_PlayerChat, OnPlayerChat, false);
 }
 
-// sm_<name> on the console (and "!sm_say" in chat), and the bare name in chat
-// only: "!say", "/chat". The bare names go through Cmd_ChatOnly, without a
-// permission on the listener: "say" is the command every chat line is, and a
-// core before v1.0.68 hands a chat listener the console command of the same
-// name too -- with the permission there, every player's chat would be
-// answered "no access". Cmd_ChatOnly drops all but chat and checks admin.chat
-// itself.
-void RegisterChatCommand(const char[] name, Source2ModChatHandler handler)
+// The bare name, as Source2Mod plugins name their commands ("kick", "!kick").
+// A name the engine (or another plugin) already has is registered as
+// sm_<name> instead: on the console that full name, in chat "!<name>" all the
+// same -- the core takes a chat command without its sm_ prefix (an older core
+// needs "!sm_<name>"). Registering the taken bare name would listen on the
+// engine's own command (its "exec" of every cfg, "+map" at the start). A
+// name of ours from before a hot reload is ours, not taken.
+void RegisterChatCommand(const char[] name, Source2ModChatHandler handler, const char[] permission = PERM_CHAT)
 {
-	char prefixed[32];
-	Source2ModApi.Format(prefixed, sizeof(prefixed), "sm_%s", name);
-	Source2ModCommands.RegisterConCommand(prefixed, handler, PERM_CHAT);
-	Source2ModCommands.RegisterChatListener(name, Cmd_ChatOnly);
+	if (Source2ModCommands.Exists(name, true) && !IsOwnCommand(name))
+	{
+		char prefixed[64];
+		Source2ModApi.Format(prefixed, sizeof(prefixed), "sm_%s", name);
+		Source2ModCommands.RegisterConCommand(prefixed, handler, permission);
+	}
+	else
+		Source2ModCommands.RegisterConCommand(name, handler, permission);
 }
 
-public void Cmd_ChatOnly(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
+// Ours from before a hot reload: the core keeps the ConCommand and hands it
+// back; its help text says so ("Registered command: <name>").
+bool IsOwnCommand(const char[] name)
 {
-	if (!ctx.IsFromChat())
-		return;
-	int slot = ctx.GetPlayerSlot().Get();
-	if (!IsChatAdmin(slot))
-	{
-		// The core's own answer, as for any command without the permission.
-		Reply(ctx, "%t", "No Access");
-		return;
-	}
-
-	char name[32];
-	args.Arg(0, name, sizeof(name));
-	int start = (name[0] == '!' || name[0] == '/') ? 1 : 0;
-	if (Source2ModUtils.Equal(name[start], "say", false))       Cmd_Say(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "csay", false)) Cmd_CSay(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "hsay", false)) Cmd_HSay(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "chat", false)) Cmd_Chat(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "psay", false)) Cmd_PSay(ctx, args, post);
+	char help[128], expected[128];
+	int flags[2];
+	if (!Source2ModCommands.GetInfo(name, help, sizeof(help), flags))
+		return false;
+	Source2ModApi.Format(expected, sizeof(expected), "Registered command: %s", name);
+	return Source2ModUtils.Equal(help, expected);
 }
 
 void RegisterConfig()
 {
 	Source2ModConfigDefaults defaults = new Source2ModConfigDefaults();
-	defaults.AddBool("ShowNames", true, "The admin's name on sm_say, sm_csay and sm_hsay (false: \"ADMIN\")");
-	defaults.AddInt("HintSeconds", 5, "How long sm_hsay stays on the screen");
+	defaults.AddBool("ShowNames", true, "The admin's name on sm_say, csay and hsay (false: \"ADMIN\")");
+	defaults.AddInt("HintSeconds", 5, "How long hsay stays on the screen");
 	defaults.AddBool("TeamChatToAdmins", true, "say_team @message goes to the admins, from anybody");
-	defaults.AddBool("ChatShortcuts", true, "say @ (sm_say), @@ (sm_psay) and @@@ (sm_csay) for admins");
+	defaults.AddBool("ChatShortcuts", true, "say @ (sm_say), @@ (psay) and @@@ (csay) for admins");
 
 	// The handle lives as long as the plugin; OnConfig gets it on every reload.
 	defaults.Register("config", OnConfig);
