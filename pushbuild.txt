@@ -1,1 +1,2 @@
 # One line per release: append what changed and the CI cuts the next tag.
+First release: sm_say, sm_csay, sm_hsay, sm_chat and sm_psay, and the @ shortcuts in chat (say_team @ to the admins), in one Source2Mod SourcePawn plugin.
