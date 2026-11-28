@@ -1,0 +1,52 @@
+// AdminChat_s2m: Polish phrases (pl). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"pl"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"pl"		"ADMIN"
+	}
+	"No Access"
+	{
+		"pl"		"Nie masz dostępu do tej komendy."
+	}
+	"Say Label"
+	{
+		"pl"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"pl"		"(ADMINI) {1}:"
+	}
+	"To Admins Label"
+	{
+		"pl"		"(DO ADMINÓW) {1}:"
+	}
+	"Private Label"
+	{
+		"pl"		"(Prywatnie do {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"pl"		"Użycie: sm_say <wiadomość>"
+	}
+	"CSay Usage"
+	{
+		"pl"		"Użycie: sm_csay <wiadomość>"
+	}
+	"HSay Usage"
+	{
+		"pl"		"Użycie: sm_hsay <wiadomość>"
+	}
+	"Chat Usage"
+	{
+		"pl"		"Użycie: sm_chat <wiadomość>"
+	}
+	"PSay Usage"
+	{
+		"pl"		"Użycie: sm_psay <cel> <wiadomość>"
+	}
+}

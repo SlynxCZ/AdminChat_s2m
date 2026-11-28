@@ -1,0 +1,52 @@
+// AdminChat_s2m: Russian phrases (ru). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ru"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"ru"		"ADMIN"
+	}
+	"No Access"
+	{
+		"ru"		"У тебя нет доступа к этой команде."
+	}
+	"Say Label"
+	{
+		"ru"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"ru"		"(АДМИНЫ) {1}:"
+	}
+	"To Admins Label"
+	{
+		"ru"		"(АДМИНАМ) {1}:"
+	}
+	"Private Label"
+	{
+		"ru"		"(Лично для {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"ru"		"Использование: sm_say <сообщение>"
+	}
+	"CSay Usage"
+	{
+		"ru"		"Использование: sm_csay <сообщение>"
+	}
+	"HSay Usage"
+	{
+		"ru"		"Использование: sm_hsay <сообщение>"
+	}
+	"Chat Usage"
+	{
+		"ru"		"Использование: sm_chat <сообщение>"
+	}
+	"PSay Usage"
+	{
+		"ru"		"Использование: sm_psay <цель> <сообщение>"
+	}
+}

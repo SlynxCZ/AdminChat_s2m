@@ -1,0 +1,52 @@
+// AdminChat_s2m: European Portuguese phrases (pt_p). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"pt_p"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"pt_p"		"ADMIN"
+	}
+	"No Access"
+	{
+		"pt_p"		"Não tens acesso a este comando."
+	}
+	"Say Label"
+	{
+		"pt_p"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"pt_p"		"(ADMINS) {1}:"
+	}
+	"To Admins Label"
+	{
+		"pt_p"		"(PARA ADMINS) {1}:"
+	}
+	"Private Label"
+	{
+		"pt_p"		"(Privado para {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"pt_p"		"Utilização: sm_say <mensagem>"
+	}
+	"CSay Usage"
+	{
+		"pt_p"		"Utilização: sm_csay <mensagem>"
+	}
+	"HSay Usage"
+	{
+		"pt_p"		"Utilização: sm_hsay <mensagem>"
+	}
+	"Chat Usage"
+	{
+		"pt_p"		"Utilização: sm_chat <mensagem>"
+	}
+	"PSay Usage"
+	{
+		"pt_p"		"Utilização: sm_psay <alvo> <mensagem>"
+	}
+}

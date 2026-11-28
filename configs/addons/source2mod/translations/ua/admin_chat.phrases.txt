@@ -1,0 +1,52 @@
+// AdminChat_s2m: Ukrainian phrases (ua). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ua"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"ua"		"ADMIN"
+	}
+	"No Access"
+	{
+		"ua"		"У тебе немає доступу до цієї команди."
+	}
+	"Say Label"
+	{
+		"ua"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"ua"		"(АДМІНИ) {1}:"
+	}
+	"To Admins Label"
+	{
+		"ua"		"(АДМІНАМ) {1}:"
+	}
+	"Private Label"
+	{
+		"ua"		"(Особисто для {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"ua"		"Використання: sm_say <повідомлення>"
+	}
+	"CSay Usage"
+	{
+		"ua"		"Використання: sm_csay <повідомлення>"
+	}
+	"HSay Usage"
+	{
+		"ua"		"Використання: sm_hsay <повідомлення>"
+	}
+	"Chat Usage"
+	{
+		"ua"		"Використання: sm_chat <повідомлення>"
+	}
+	"PSay Usage"
+	{
+		"ua"		"Використання: sm_psay <ціль> <повідомлення>"
+	}
+}

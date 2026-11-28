@@ -1,0 +1,52 @@
+// AdminChat_s2m: Korean phrases (ko). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ko"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"ko"		"ADMIN"
+	}
+	"No Access"
+	{
+		"ko"		"이 명령에 대한 권한이 없습니다."
+	}
+	"Say Label"
+	{
+		"ko"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"ko"		"(관리자) {1}:"
+	}
+	"To Admins Label"
+	{
+		"ko"		"(관리자에게) {1}:"
+	}
+	"Private Label"
+	{
+		"ko"		"({2}에게 귓속말) {1}:"
+	}
+	"Say Usage"
+	{
+		"ko"		"사용법: sm_say <메시지>"
+	}
+	"CSay Usage"
+	{
+		"ko"		"사용법: sm_csay <메시지>"
+	}
+	"HSay Usage"
+	{
+		"ko"		"사용법: sm_hsay <메시지>"
+	}
+	"Chat Usage"
+	{
+		"ko"		"사용법: sm_chat <메시지>"
+	}
+	"PSay Usage"
+	{
+		"ko"		"사용법: sm_psay <대상> <메시지>"
+	}
+}

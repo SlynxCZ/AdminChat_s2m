@@ -1,0 +1,52 @@
+// AdminChat_s2m: Norwegian phrases (no). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"no"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"no"		"ADMIN"
+	}
+	"No Access"
+	{
+		"no"		"Du har ikke tilgang til denne kommandoen."
+	}
+	"Say Label"
+	{
+		"no"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"no"		"(ADMINER) {1}:"
+	}
+	"To Admins Label"
+	{
+		"no"		"(TIL ADMINER) {1}:"
+	}
+	"Private Label"
+	{
+		"no"		"(Privat til {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"no"		"Bruk: sm_say <melding>"
+	}
+	"CSay Usage"
+	{
+		"no"		"Bruk: sm_csay <melding>"
+	}
+	"HSay Usage"
+	{
+		"no"		"Bruk: sm_hsay <melding>"
+	}
+	"Chat Usage"
+	{
+		"no"		"Bruk: sm_chat <melding>"
+	}
+	"PSay Usage"
+	{
+		"no"		"Bruk: sm_psay <mål> <melding>"
+	}
+}

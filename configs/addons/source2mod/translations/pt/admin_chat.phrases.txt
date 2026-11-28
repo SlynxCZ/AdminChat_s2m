@@ -1,0 +1,52 @@
+// AdminChat_s2m: Brazilian Portuguese phrases (pt). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"pt"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"pt"		"ADMIN"
+	}
+	"No Access"
+	{
+		"pt"		"Você não tem acesso a este comando."
+	}
+	"Say Label"
+	{
+		"pt"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"pt"		"(ADMINS) {1}:"
+	}
+	"To Admins Label"
+	{
+		"pt"		"(PARA ADMINS) {1}:"
+	}
+	"Private Label"
+	{
+		"pt"		"(Privado para {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"pt"		"Uso: sm_say <mensagem>"
+	}
+	"CSay Usage"
+	{
+		"pt"		"Uso: sm_csay <mensagem>"
+	}
+	"HSay Usage"
+	{
+		"pt"		"Uso: sm_hsay <mensagem>"
+	}
+	"Chat Usage"
+	{
+		"pt"		"Uso: sm_chat <mensagem>"
+	}
+	"PSay Usage"
+	{
+		"pt"		"Uso: sm_psay <alvo> <mensagem>"
+	}
+}

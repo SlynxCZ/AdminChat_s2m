@@ -1,0 +1,52 @@
+// AdminChat_s2m: Latvian phrases (lv). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"lv"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"lv"		"ADMIN"
+	}
+	"No Access"
+	{
+		"lv"		"Tev nav piekļuves šai komandai."
+	}
+	"Say Label"
+	{
+		"lv"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"lv"		"(ADMINI) {1}:"
+	}
+	"To Admins Label"
+	{
+		"lv"		"(ADMINIEM) {1}:"
+	}
+	"Private Label"
+	{
+		"lv"		"(Privāti {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"lv"		"Lietojums: sm_say <ziņa>"
+	}
+	"CSay Usage"
+	{
+		"lv"		"Lietojums: sm_csay <ziņa>"
+	}
+	"HSay Usage"
+	{
+		"lv"		"Lietojums: sm_hsay <ziņa>"
+	}
+	"Chat Usage"
+	{
+		"lv"		"Lietojums: sm_chat <ziņa>"
+	}
+	"PSay Usage"
+	{
+		"lv"		"Lietojums: sm_psay <mērķis> <ziņa>"
+	}
+}

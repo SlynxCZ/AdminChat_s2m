@@ -1,0 +1,52 @@
+// AdminChat_s2m: French phrases (fr). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"fr"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"fr"		"ADMIN"
+	}
+	"No Access"
+	{
+		"fr"		"Vous n'avez pas accès à cette commande."
+	}
+	"Say Label"
+	{
+		"fr"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"fr"		"(ADMINS) {1}:"
+	}
+	"To Admins Label"
+	{
+		"fr"		"(AUX ADMINS) {1}:"
+	}
+	"Private Label"
+	{
+		"fr"		"(Privé à {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"fr"		"Utilisation : sm_say <message>"
+	}
+	"CSay Usage"
+	{
+		"fr"		"Utilisation : sm_csay <message>"
+	}
+	"HSay Usage"
+	{
+		"fr"		"Utilisation : sm_hsay <message>"
+	}
+	"Chat Usage"
+	{
+		"fr"		"Utilisation : sm_chat <message>"
+	}
+	"PSay Usage"
+	{
+		"fr"		"Utilisation : sm_psay <cible> <message>"
+	}
+}

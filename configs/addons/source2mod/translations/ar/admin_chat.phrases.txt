@@ -1,0 +1,52 @@
+// AdminChat_s2m: Arabic phrases (ar). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ar"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"ar"		"ADMIN"
+	}
+	"No Access"
+	{
+		"ar"		"ليس لديك صلاحية لاستخدام هذا الأمر."
+	}
+	"Say Label"
+	{
+		"ar"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"ar"		"(ADMINS) {1}:"
+	}
+	"To Admins Label"
+	{
+		"ar"		"(إلى الأدمنز) {1}:"
+	}
+	"Private Label"
+	{
+		"ar"		"(خاص إلى {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"ar"		"الاستخدام: sm_say <رسالة>"
+	}
+	"CSay Usage"
+	{
+		"ar"		"الاستخدام: sm_csay <رسالة>"
+	}
+	"HSay Usage"
+	{
+		"ar"		"الاستخدام: sm_hsay <رسالة>"
+	}
+	"Chat Usage"
+	{
+		"ar"		"الاستخدام: sm_chat <رسالة>"
+	}
+	"PSay Usage"
+	{
+		"ar"		"الاستخدام: sm_psay <الهدف> <رسالة>"
+	}
+}

@@ -1,0 +1,52 @@
+// AdminChat_s2m: Simplified Chinese phrases (chi). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"chi"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"chi"		"ADMIN"
+	}
+	"No Access"
+	{
+		"chi"		"你没有权限使用此命令。"
+	}
+	"Say Label"
+	{
+		"chi"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"chi"		"(管理员) {1}:"
+	}
+	"To Admins Label"
+	{
+		"chi"		"(致管理员) {1}:"
+	}
+	"Private Label"
+	{
+		"chi"		"(私聊给 {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"chi"		"用法：sm_say <消息>"
+	}
+	"CSay Usage"
+	{
+		"chi"		"用法：sm_csay <消息>"
+	}
+	"HSay Usage"
+	{
+		"chi"		"用法：sm_hsay <消息>"
+	}
+	"Chat Usage"
+	{
+		"chi"		"用法：sm_chat <消息>"
+	}
+	"PSay Usage"
+	{
+		"chi"		"用法：sm_psay <目标> <消息>"
+	}
+}

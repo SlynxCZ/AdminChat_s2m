@@ -1,0 +1,52 @@
+// AdminChat_s2m: Hebrew phrases (he). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"he"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"he"		"ADMIN"
+	}
+	"No Access"
+	{
+		"he"		"אין לך גישה לפקודה זו."
+	}
+	"Say Label"
+	{
+		"he"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"he"		"(ADMINS) {1}:"
+	}
+	"To Admins Label"
+	{
+		"he"		"(לאדמינים) {1}:"
+	}
+	"Private Label"
+	{
+		"he"		"(פרטי ל-{2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"he"		"שימוש: sm_say <הודעה>"
+	}
+	"CSay Usage"
+	{
+		"he"		"שימוש: sm_csay <הודעה>"
+	}
+	"HSay Usage"
+	{
+		"he"		"שימוש: sm_hsay <הודעה>"
+	}
+	"Chat Usage"
+	{
+		"he"		"שימוש: sm_chat <הודעה>"
+	}
+	"PSay Usage"
+	{
+		"he"		"שימוש: sm_psay <מטרה> <הודעה>"
+	}
+}

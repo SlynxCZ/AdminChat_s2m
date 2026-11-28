@@ -1,0 +1,52 @@
+// AdminChat_s2m: Turkish phrases (tr). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"tr"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"tr"		"ADMIN"
+	}
+	"No Access"
+	{
+		"tr"		"Bu komuta erişimin yok."
+	}
+	"Say Label"
+	{
+		"tr"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"tr"		"(ADMINLER) {1}:"
+	}
+	"To Admins Label"
+	{
+		"tr"		"(ADMINLERE) {1}:"
+	}
+	"Private Label"
+	{
+		"tr"		"(Özel: {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"tr"		"Kullanım: sm_say <mesaj>"
+	}
+	"CSay Usage"
+	{
+		"tr"		"Kullanım: sm_csay <mesaj>"
+	}
+	"HSay Usage"
+	{
+		"tr"		"Kullanım: sm_hsay <mesaj>"
+	}
+	"Chat Usage"
+	{
+		"tr"		"Kullanım: sm_chat <mesaj>"
+	}
+	"PSay Usage"
+	{
+		"tr"		"Kullanım: sm_psay <hedef> <mesaj>"
+	}
+}

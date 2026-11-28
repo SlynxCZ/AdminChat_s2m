@@ -1,0 +1,52 @@
+// AdminChat_s2m: Thai phrases (th). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"th"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"th"		"ADMIN"
+	}
+	"No Access"
+	{
+		"th"		"คุณไม่มีสิทธิ์ใช้คำสั่งนี้"
+	}
+	"Say Label"
+	{
+		"th"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"th"		"(แอดมิน) {1}:"
+	}
+	"To Admins Label"
+	{
+		"th"		"(ถึงแอดมิน) {1}:"
+	}
+	"Private Label"
+	{
+		"th"		"(ส่วนตัวถึง {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"th"		"วิธีใช้: sm_say <ข้อความ>"
+	}
+	"CSay Usage"
+	{
+		"th"		"วิธีใช้: sm_csay <ข้อความ>"
+	}
+	"HSay Usage"
+	{
+		"th"		"วิธีใช้: sm_hsay <ข้อความ>"
+	}
+	"Chat Usage"
+	{
+		"th"		"วิธีใช้: sm_chat <ข้อความ>"
+	}
+	"PSay Usage"
+	{
+		"th"		"วิธีใช้: sm_psay <เป้าหมาย> <ข้อความ>"
+	}
+}

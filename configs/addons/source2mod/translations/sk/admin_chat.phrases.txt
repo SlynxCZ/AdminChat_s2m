@@ -1,0 +1,52 @@
+// AdminChat_s2m: Slovak phrases (sk). The English text and the #format lines are in ../admin_chat.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"sk"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"sk"		"ADMIN"
+	}
+	"No Access"
+	{
+		"sk"		"K tomuto príkazu nemáš prístup."
+	}
+	"Say Label"
+	{
+		"sk"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"sk"		"(ADMINI) {1}:"
+	}
+	"To Admins Label"
+	{
+		"sk"		"(ADMINOM) {1}:"
+	}
+	"Private Label"
+	{
+		"sk"		"(Súkromne pre {2}) {1}:"
+	}
+	"Say Usage"
+	{
+		"sk"		"Použitie: sm_say <správa>"
+	}
+	"CSay Usage"
+	{
+		"sk"		"Použitie: sm_csay <správa>"
+	}
+	"HSay Usage"
+	{
+		"sk"		"Použitie: sm_hsay <správa>"
+	}
+	"Chat Usage"
+	{
+		"sk"		"Použitie: sm_chat <správa>"
+	}
+	"PSay Usage"
+	{
+		"sk"		"Použitie: sm_psay <cieľ> <správa>"
+	}
+}
