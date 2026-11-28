@@ -1,0 +1,74 @@
+// AdminChat_s2m: every line the plugin prints. A language of your own goes next
+// to "en" in each phrase (or into translations/<code>/admin_chat.phrases.txt).
+// The targeting errors ("No matching client", ...) are the core's common.phrases.
+"Phrases"
+{
+	"Prefix"
+	{
+		"en"		"[Chat]"
+		"cze"		"[Chat]"
+	}
+	"Anonymous Admin"
+	{
+		"en"		"ADMIN"
+		"cze"		"ADMIN"
+	}
+	"No Access"
+	{
+		"en"		"You do not have access to this command."
+		"cze"		"K tomuto příkazu nemáš přístup."
+	}
+
+	// ---- the labels in front of a message: {1} who sent it ----
+	"Say Label"
+	{
+		"#format"	"{1:s}"
+		"en"		"(ADMIN) {1}:"
+		"cze"		"(ADMIN) {1}:"
+	}
+	"Admins Label"
+	{
+		"#format"	"{1:s}"
+		"en"		"(ADMINS) {1}:"
+		"cze"		"(ADMINI) {1}:"
+	}
+	"To Admins Label"
+	{
+		"#format"	"{1:s}"
+		"en"		"(TO ADMINS) {1}:"
+		"cze"		"(ADMINŮM) {1}:"
+	}
+	"Private Label"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"(Private to {2}) {1}:"
+		"cze"		"(Soukromě pro {2}) {1}:"
+	}
+
+	// ---- command answers ----
+	"Say Usage"
+	{
+		"en"		"Usage: sm_say <message>"
+		"cze"		"Použití: sm_say <zpráva>"
+	}
+	"CSay Usage"
+	{
+		"en"		"Usage: sm_csay <message>"
+		"cze"		"Použití: sm_csay <zpráva>"
+	}
+	"HSay Usage"
+	{
+		"en"		"Usage: sm_hsay <message>"
+		"cze"		"Použití: sm_hsay <zpráva>"
+	}
+	"Chat Usage"
+	{
+		"en"		"Usage: sm_chat <message>"
+		"cze"		"Použití: sm_chat <zpráva>"
+	}
+	"PSay Usage"
+	{
+		"en"		"Usage: sm_psay <target> <message>"
+		"cze"		"Použití: sm_psay <cíl> <zpráva>"
+	}
+}

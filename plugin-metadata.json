@@ -1,0 +1,8 @@
+{
+    "name": "admin_chat",
+    "display_name": "AdminChat",
+    "description": "Admin chat: say, center and hint messages, admin-only chat, private messages and the @ shortcuts",
+    "author": "Slynx (˙·٠● S l y n x ●٠·˙)",
+    "url": "https://github.com/SlynxCZ/AdminChat_s2m",
+    "version": "{{semver}} @ {{github-sha}}"
+}
